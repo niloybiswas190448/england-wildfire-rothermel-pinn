@@ -1,0 +1,296 @@
+{
+ "reproduction_max_abs_diff_burned_sorensen": {
+  "calibrated_rothermel": 8.881784197001252e-16,
+  "standard_rothermel": 9.71445146547012e-16
+ },
+ "comparisons": [
+  {
+   "metric": "growth_sorensen",
+   "model": "standard_rothermel",
+   "zone": "all",
+   "n": 39,
+   "cfd": 0.07837535429160504,
+   "uniform": 0.07587788509488906,
+   "diff": 0.0024974691967159777,
+   "ci95": [
+    0.0008,
+    0.0044
+   ],
+   "p": 0.001593691278261223,
+   "cfd_better": 24,
+   "q_bh": 0.009562147669567339
+  },
+  {
+   "metric": "growth_sorensen",
+   "model": "standard_rothermel",
+   "zone": "lowland",
+   "n": 30,
+   "cfd": 0.0753188568987249,
+   "uniform": 0.07321038369136706,
+   "diff": 0.002108473207357846,
+   "ci95": [
+    0.0003,
+    0.0045
+   ],
+   "p": 0.01640548818938219,
+   "cfd_better": 17,
+   "q_bh": 0.02948237611738238
+  },
+  {
+   "metric": "growth_sorensen",
+   "model": "standard_rothermel",
+   "zone": "upland",
+   "n": 9,
+   "cfd": 0.08856367893453884,
+   "uniform": 0.08476955643996242,
+   "diff": 0.0037941224945764137,
+   "ci95": [
+    0.001,
+    0.0075
+   ],
+   "p": 0.03125,
+   "cfd_better": 7,
+   "q_bh": 0.0375
+  },
+  {
+   "metric": "growth_sorensen",
+   "model": "calibrated_rothermel",
+   "zone": "all",
+   "n": 39,
+   "cfd": 0.1055520084017029,
+   "uniform": 0.10380115274532258,
+   "diff": 0.001750855656380349,
+   "ci95": [
+    -0.0002,
+    0.0038
+   ],
+   "p": 0.019654917411588254,
+   "cfd_better": 23,
+   "q_bh": 0.02948237611738238
+  },
+  {
+   "metric": "growth_sorensen",
+   "model": "calibrated_rothermel",
+   "zone": "lowland",
+   "n": 30,
+   "cfd": 0.10703824747210113,
+   "uniform": 0.10637959901644245,
+   "diff": 0.0006586484556586489,
+   "ci95": [
+    -0.0016,
+    0.003
+   ],
+   "p": 0.2704446505482768,
+   "cfd_better": 15,
+   "q_bh": 0.2704446505482768
+  },
+  {
+   "metric": "growth_sorensen",
+   "model": "calibrated_rothermel",
+   "zone": "upland",
+   "n": 9,
+   "cfd": 0.1005978781670423,
+   "uniform": 0.09520633184158962,
+   "diff": 0.005391546325452682,
+   "ci95": [
+    0.0019,
+    0.01
+   ],
+   "p": 0.0078125,
+   "cfd_better": 8,
+   "q_bh": 0.0234375
+  },
+  {
+   "metric": "abs_lgr",
+   "model": "standard_rothermel",
+   "zone": "all",
+   "n": 39,
+   "cfd": 2.5376775077426195,
+   "uniform": 2.586406772608418,
+   "diff": -0.04872926486579813,
+   "ci95": [
+    -0.0777,
+    -0.0207
+   ],
+   "p": 0.0008737536143960085,
+   "cfd_better": 29,
+   "q_bh": 0.0026212608431880253
+  },
+  {
+   "metric": "abs_lgr",
+   "model": "standard_rothermel",
+   "zone": "lowland",
+   "n": 30,
+   "cfd": 2.8060502418020943,
+   "uniform": 2.855040320145592,
+   "diff": -0.04899007834349855,
+   "ci95": [
+    -0.0745,
+    -0.0245
+   ],
+   "p": 0.0006891347112581481,
+   "cfd_better": 23,
+   "q_bh": 0.0026212608431880253
+  },
+  {
+   "metric": "abs_lgr",
+   "model": "standard_rothermel",
+   "zone": "upland",
+   "n": 9,
+   "cfd": 1.643101727544372,
+   "uniform": 1.6909616141511692,
+   "diff": -0.04785988660679673,
+   "ci95": [
+    -0.1232,
+    0.0344
+   ],
+   "p": 0.359375,
+   "cfd_better": 6,
+   "q_bh": 0.43125
+  },
+  {
+   "metric": "abs_lgr",
+   "model": "calibrated_rothermel",
+   "zone": "all",
+   "n": 39,
+   "cfd": 1.7696120057118416,
+   "uniform": 1.8213218201865022,
+   "diff": -0.0517098144746611,
+   "ci95": [
+    -0.0876,
+    -0.0147
+   ],
+   "p": 0.013498645303741143,
+   "cfd_better": 24,
+   "q_bh": 0.020247967955611713
+  },
+  {
+   "metric": "abs_lgr",
+   "model": "calibrated_rothermel",
+   "zone": "lowland",
+   "n": 30,
+   "cfd": 1.8860223002881014,
+   "uniform": 1.9352351565348775,
+   "diff": -0.04921285624677689,
+   "ci95": [
+    -0.0897,
+    -0.0091
+   ],
+   "p": 0.011725883291066096,
+   "cfd_better": 20,
+   "q_bh": 0.020247967955611713
+  },
+  {
+   "metric": "abs_lgr",
+   "model": "calibrated_rothermel",
+   "zone": "upland",
+   "n": 9,
+   "cfd": 1.381577690457644,
+   "uniform": 1.4416106990252524,
+   "diff": -0.06003300856760848,
+   "ci95": [
+    -0.146,
+    0.0146
+   ],
+   "p": 0.5703125,
+   "cfd_better": 4,
+   "q_bh": 0.5703125
+  },
+  {
+   "metric": "burned_sorensen",
+   "model": "standard_rothermel",
+   "zone": "all",
+   "n": 39,
+   "cfd": 0.5979586869459859,
+   "uniform": 0.587614706619484,
+   "diff": 0.010343980326501847,
+   "ci95": [
+    0.0056,
+    0.0152
+   ],
+   "p": 3.1051083457569954e-05,
+   "cfd_better": 33,
+   "q_bh": 9.315325037270986e-05
+  },
+  {
+   "metric": "burned_sorensen",
+   "model": "standard_rothermel",
+   "zone": "lowland",
+   "n": 30,
+   "cfd": 0.582239334731279,
+   "uniform": 0.5741681888868758,
+   "diff": 0.00807114584440314,
+   "ci95": [
+    0.003,
+    0.0131
+   ],
+   "p": 0.0010737559892089305,
+   "cfd_better": 24,
+   "q_bh": 0.0016106339838133958
+  },
+  {
+   "metric": "burned_sorensen",
+   "model": "standard_rothermel",
+   "zone": "upland",
+   "n": 9,
+   "cfd": 0.6503565276616755,
+   "uniform": 0.6324364323948445,
+   "diff": 0.017920095266830874,
+   "ci95": [
+    0.0081,
+    0.0305
+   ],
+   "p": 0.00390625,
+   "cfd_better": 9,
+   "q_bh": 0.00390625
+  },
+  {
+   "metric": "burned_sorensen",
+   "model": "calibrated_rothermel",
+   "zone": "all",
+   "n": 39,
+   "cfd": 0.7476917990209514,
+   "uniform": 0.7370180017497104,
+   "diff": 0.01067379727124091,
+   "ci95": [
+    0.0053,
+    0.0169
+   ],
+   "p": 1.1024445315156503e-05,
+   "cfd_better": 31,
+   "q_bh": 6.614667189093902e-05
+  },
+  {
+   "metric": "burned_sorensen",
+   "model": "calibrated_rothermel",
+   "zone": "lowland",
+   "n": 30,
+   "cfd": 0.7443571525610595,
+   "uniform": 0.7353081494561194,
+   "diff": 0.009049003104940147,
+   "ci95": [
+    0.0033,
+    0.016
+   ],
+   "p": 0.0005280043927761498,
+   "cfd_better": 22,
+   "q_bh": 0.0010560087855522996
+  },
+  {
+   "metric": "burned_sorensen",
+   "model": "calibrated_rothermel",
+   "zone": "upland",
+   "n": 9,
+   "cfd": 0.7588072872205907,
+   "uniform": 0.7427175093950137,
+   "diff": 0.016089777825576787,
+   "ci95": [
+    0.0051,
+    0.0296
+   ],
+   "p": 0.00390625,
+   "cfd_better": 9,
+   "q_bh": 0.00390625
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "rule": "see a4_generalisation.py docstring",
+ "fires": [
+  32725,
+  32740,
+  1292
+ ]
+}

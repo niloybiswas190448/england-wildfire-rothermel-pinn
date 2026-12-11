@@ -1,0 +1,227 @@
+{
+ "event_id": 32740,
+ "dominant_fuel": "semi-natural grassland",
+ "base": {
+  "task": "forecast",
+  "fuel_scheme": "le",
+  "wind": "cfd",
+  "curing": "schedule",
+  "n_test_det": 12,
+  "n_test_overpasses": 5,
+  "burned_sorensen": 0.48999122460634703,
+  "hit_rate": 0.5,
+  "early_rate": 0.4444444444444444,
+  "false_alarm_ha": 6.4799999999999995,
+  "final_sorensen": 0.5543257284843008,
+  "burned_area_end_ha": 914.49
+ },
+ "oat": [
+  {
+   "factor": "ln_adj_dominant",
+   "value": -0.6931471805599453,
+   "burned_sorensen": 0.5666547939488951,
+   "burned_area_end_ha": 637.74
+  },
+  {
+   "factor": "ln_adj_dominant",
+   "value": -0.23104906018664845,
+   "burned_sorensen": 0.5192928828788699,
+   "burned_area_end_ha": 794.25
+  },
+  {
+   "factor": "ln_adj_dominant",
+   "value": 0.2310490601866484,
+   "burned_sorensen": 0.4613240975619755,
+   "burned_area_end_ha": 1086.3
+  },
+  {
+   "factor": "ln_adj_dominant",
+   "value": 0.6931471805599453,
+   "burned_sorensen": 0.423539601297683,
+   "burned_area_end_ha": 1595.34
+  },
+  {
+   "factor": "ln_c_w",
+   "value": -0.6931471805599453,
+   "burned_sorensen": 0.5683846444509846,
+   "burned_area_end_ha": 688.77
+  },
+  {
+   "factor": "ln_c_w",
+   "value": -0.23104906018664845,
+   "burned_sorensen": 0.5200398136541284,
+   "burned_area_end_ha": 835.8299999999999
+  },
+  {
+   "factor": "ln_c_w",
+   "value": 0.2310490601866484,
+   "burned_sorensen": 0.460227208948199,
+   "burned_area_end_ha": 1042.56
+  },
+  {
+   "factor": "ln_c_w",
+   "value": 0.6931471805599453,
+   "burned_sorensen": 0.4222613585201242,
+   "burned_area_end_ha": 1466.46
+  },
+  {
+   "factor": "ln_c_s",
+   "value": -0.6931471805599453,
+   "burned_sorensen": 0.49065863796543263,
+   "burned_area_end_ha": 906.2099999999999
+  },
+  {
+   "factor": "ln_c_s",
+   "value": -0.23104906018664845,
+   "burned_sorensen": 0.49033872784898075,
+   "burned_area_end_ha": 913.68
+  },
+  {
+   "factor": "ln_c_s",
+   "value": 0.2310490601866484,
+   "burned_sorensen": 0.48967957486471425,
+   "burned_area_end_ha": 914.9399999999999
+  },
+  {
+   "factor": "ln_c_s",
+   "value": 0.6931471805599453,
+   "burned_sorensen": 0.4886650698983031,
+   "burned_area_end_ha": 938.88
+  },
+  {
+   "factor": "wind_speed_scale",
+   "value": 0.8,
+   "burned_sorensen": 0.529190177211054,
+   "burned_area_end_ha": 802.0799999999999
+  },
+  {
+   "factor": "wind_speed_scale",
+   "value": 0.9333333333333333,
+   "burned_sorensen": 0.5032496564283603,
+   "burned_area_end_ha": 875.43
+  },
+  {
+   "factor": "wind_speed_scale",
+   "value": 1.0666666666666667,
+   "burned_sorensen": 0.47674758278293244,
+   "burned_area_end_ha": 986.8499999999999
+  },
+  {
+   "factor": "wind_speed_scale",
+   "value": 1.2,
+   "burned_sorensen": 0.4572476147296867,
+   "burned_area_end_ha": 1057.1399999999999
+  },
+  {
+   "factor": "wind_dir_offset_deg",
+   "value": -20.0,
+   "burned_sorensen": 0.4657043765231702,
+   "burned_area_end_ha": 967.68
+  },
+  {
+   "factor": "wind_dir_offset_deg",
+   "value": -6.666666666666666,
+   "burned_sorensen": 0.47992468367209973,
+   "burned_area_end_ha": 946.0799999999999
+  },
+  {
+   "factor": "wind_dir_offset_deg",
+   "value": 6.666666666666668,
+   "burned_sorensen": 0.501048276965968,
+   "burned_area_end_ha": 919.8
+  },
+  {
+   "factor": "wind_dir_offset_deg",
+   "value": 20.0,
+   "burned_sorensen": 0.522191490658337,
+   "burned_area_end_ha": 876.78
+  },
+  {
+   "factor": "moisture_offset_pp",
+   "value": -2.0,
+   "burned_sorensen": 0.4350339884655739,
+   "burned_area_end_ha": 1330.74
+  },
+  {
+   "factor": "moisture_offset_pp",
+   "value": -0.6666666666666667,
+   "burned_sorensen": 0.46493048895767286,
+   "burned_area_end_ha": 1070.9099999999999
+  },
+  {
+   "factor": "moisture_offset_pp",
+   "value": 0.6666666666666665,
+   "burned_sorensen": 0.5239807280244277,
+   "burned_area_end_ha": 781.11
+  },
+  {
+   "factor": "moisture_offset_pp",
+   "value": 2.0,
+   "burned_sorensen": 0.5749897168896868,
+   "burned_area_end_ha": 648.99
+  }
+ ],
+ "morris": {
+  "burned_sorensen": {
+   "mu_star": [
+    0.1507733627022539,
+    0.11697757160625215,
+    0.002175373978033543,
+    0.047421017522385506,
+    0.060060814576938105,
+    0.14391660930598987
+   ],
+   "mu_star_conf": [
+    0.01524338508957293,
+    0.019435802212750715,
+    0.0011016756210657447,
+    0.011629854700563966,
+    0.01678535855320026,
+    0.02394162727963031
+   ],
+   "sigma": [
+    0.026874620824607297,
+    0.0341083668995273,
+    0.0022924389276026795,
+    0.019933582081783578,
+    0.026232158131559324,
+    0.039930967418151206
+   ]
+  },
+  "ln_burned_area": {
+   "mu_star": [
+    0.946724497498607,
+    0.5894623169462271,
+    0.015274844207677774,
+    0.29077200524054975,
+    0.08043671467434388,
+    0.7588585775974673
+   ],
+   "mu_star_conf": [
+    0.15999377770089915,
+    0.12790946496602562,
+    0.009325448540941153,
+    0.08880214993552255,
+    0.04413481850600818,
+    0.18031153050262533
+   ],
+   "sigma": [
+    0.2919210155946881,
+    0.21667702932013108,
+    0.01661528032763231,
+    0.15505818889510462,
+    0.07265579009664332,
+    0.30514102509790897
+   ]
+  },
+  "names": [
+   "ln_adj_dominant",
+   "ln_c_w",
+   "ln_c_s",
+   "wind_speed_scale",
+   "wind_dir_offset_deg",
+   "moisture_offset_pp"
+  ]
+ },
+ "n_morris_runs": 70
+}

@@ -1,0 +1,92 @@
+{
+ "p3_domains.py": [
+  {
+   "repository_line": "R = os.environ.get(\"WILDFIRE_ROOT\", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))",
+   "original_line": "R = r\"D:\\UCL_PHD\\UK_Wildfire_Database\""
+  }
+ ],
+ "p4_living_england.py": [
+  {
+   "repository_line": "R = os.environ.get(\"WILDFIRE_ROOT\", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))",
+   "original_line": "R = r\"D:\\UCL_PHD\\UK_Wildfire_Database\""
+  }
+ ],
+ "v1_midas_wind.py": [
+  {
+   "repository_line": "ROOT = os.environ.get(\"WILDFIRE_ROOT\", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))",
+   "original_line": "ROOT = r\"D:\\UCL_PHD\\UK_Wildfire_Database\""
+  }
+ ],
+ "a1_results.py": [
+  {
+   "repository_line": "SM = os.path.join(os.environ.get(\"WILDFIRE_ROOT\", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), \"08_spread_model\")",
+   "original_line": "SM = r\"D:\\UCL_PHD\\UK_Wildfire_Database\\08_spread_model\""
+  }
+ ],
+ "a2_covariates.py": [
+  {
+   "repository_line": "SM = os.path.join(os.environ.get(\"WILDFIRE_ROOT\", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), \"08_spread_model\")",
+   "original_line": "SM = r\"D:\\UCL_PHD\\UK_Wildfire_Database\\08_spread_model\""
+  }
+ ],
+ "a3_robustness.py": [
+  {
+   "repository_line": "SM = os.path.join(os.environ.get(\"WILDFIRE_ROOT\", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), \"08_spread_model\")",
+   "original_line": "SM = r\"D:\\UCL_PHD\\UK_Wildfire_Database\\08_spread_model\""
+  }
+ ],
+ "p1_events.py": [
+  {
+   "repository_line": "R = os.environ.get(\"WILDFIRE_ROOT\", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))",
+   "original_line": "R = r\"D:\\UCL_PHD\\UK_Wildfire_Database\""
+  }
+ ],
+ "p5_cfd_wind.py": [
+  {
+   "repository_line": "R = os.path.join(os.environ.get(\"WILDFIRE_ROOT\", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), \"08_spread_model\")",
+   "original_line": "R = r\"D:\\UCL_PHD\\UK_Wildfire_Database\\08_spread_model\""
+  }
+ ],
+ "run_batch.py": [
+  {
+   "repository_line": "R = os.path.join(os.environ.get(\"WILDFIRE_ROOT\", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))), \"08_spread_model\")",
+   "original_line": "R = r\"D:\\UCL_PHD\\UK_Wildfire_Database\\08_spread_model\""
+  },
+  {
+   "repository_line": "ev = pd.read_csv(os.path.join(R, \"events/events_spread.csv\"))",
+   "original_line": "ev = pd.read_csv(os.path.join(R, r\"events\\events_spread.csv\"))"
+  }
+ ],
+ "spread_common.py": [
+  {
+   "repository_line": "ROOT = os.environ.get(\"WILDFIRE_ROOT\", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))",
+   "original_line": "ROOT = r\"D:\\UCL_PHD\\UK_Wildfire_Database\""
+  },
+  {
+   "repository_line": "HOURLY = os.path.join(ROOT, \"02_weather_climate/W1_ERA5_Land/hourly_event_windows\")",
+   "original_line": "HOURLY = os.path.join(ROOT, r\"02_weather_climate\\W1_ERA5_Land\\hourly_event_windows\")"
+  },
+  {
+   "repository_line": "        ev = pd.read_csv(os.path.join(SM, \"events/events_spread.csv\"), parse_dates=[\"first_det_utc\"])",
+   "original_line": "        ev = pd.read_csv(os.path.join(SM, r\"events\\events_spread.csv\"), parse_dates=[\"first_det_utc\"])"
+  },
+  {
+   "repository_line": "        d = pyogrio.read_dataframe(os.path.join(SM, \"events/observations.gpkg\"), layer=\"detections\",",
+   "original_line": "        d = pyogrio.read_dataframe(os.path.join(SM, r\"events\\observations.gpkg\"), layer=\"detections\","
+  },
+  {
+   "repository_line": "            p = pyogrio.read_dataframe(os.path.join(SM, \"events/observations.gpkg\"), layer=\"perimeters\", where=f\"event_id = {self.eid}\")",
+   "original_line": "            p = pyogrio.read_dataframe(os.path.join(SM, r\"events\\observations.gpkg\"), layer=\"perimeters\", where=f\"event_id = {self.eid}\")"
+  }
+ ],
+ "m5_pooled_forecast.py": [
+  {
+   "repository_line": "    ev = pd.read_csv(os.path.join(SM, \"events/events_spread.csv\")).set_index(\"event_id\").loc[eid]",
+   "original_line": "    ev = pd.read_csv(os.path.join(SM, r\"events\\events_spread.csv\")).set_index(\"event_id\").loc[eid]"
+  },
+  {
+   "repository_line": "    ev = pd.read_csv(os.path.join(SM, \"events/events_spread.csv\")).set_index(\"event_id\")",
+   "original_line": "    ev = pd.read_csv(os.path.join(SM, r\"events\\events_spread.csv\")).set_index(\"event_id\")"
+  }
+ ]
+}

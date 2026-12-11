@@ -1,0 +1,34 @@
+covariate,missing_fires,retained,vif_final,dropped_because
+year,0,True,1.66,
+month,0,False,,|rho|>=0.7 with Day of year
+doy,0,True,1.83,
+duration_h,0,True,1.47,
+n_overpasses,0,False,,|rho|>=0.7 with Duration (h)
+n_detections,0,True,4.37,
+envelope_ha,0,True,4.82,
+elev_mean_m,0,False,,|rho|>=0.7 with Relief p95-p5 (m)
+relief_m,0,False,,VIF 6.0
+slope_mean_deg,0,False,,|rho|>=0.7 with Relief p95-p5 (m)
+slope_p90_deg,0,False,,|rho|>=0.7 with Relief p95-p5 (m)
+peat_share,0,True,3.93,
+cfd_speedup_mean,0,True,1.79,
+cfd_speedup_cv,0,False,,|rho|>=0.7 with Relief p95-p5 (m)
+ws_mean_ms,0,True,1.85,
+ws_max_ms,0,False,,"|rho|>=0.7 with Wind speed, mean"
+wind_steadiness,0,True,1.96,
+t2m_mean_c,0,False,,"|rho|>=0.7 with Max. temp., 7 d before"
+rh_min_pct,0,False,,"|rho|>=0.7 with Fuel moisture (EMC), mean"
+emc_mean_pct,0,True,3.49,
+emc_min_pct,0,False,,"|rho|>=0.7 with Fuel moisture (EMC), mean"
+share_semi-natural_grassland,0,True,2.22,
+share_improved_grassland,0,True,1.45,
+share_heather,0,True,2.49,
+share_bog,0,True,4.16,
+share_bracken,0,True,2.53,
+share_fen_marsh_swamp,0,True,2.36,
+share_scrub,0,True,1.36,
+share_arable,0,False,,VIF 8.3
+share_woodland,0,True,1.65,
+rain_30d_mm,13,True,1.47,
+dry_days_30d,13,False,,"|rho|>=0.7 with Rain, 30 d before"
+tasmax_7d_c,13,True,2.94,

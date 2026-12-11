@@ -1,0 +1,20 @@
+{
+ "n_events": 23,
+ "pooled": {
+  "form": "rothermel",
+  "adj": {
+   "semi-natural grassland": 0.8781081132451508,
+   "improved grassland": 1.176086944951566,
+   "heather (dwarf shrub heath)": 1.7543039715333935,
+   "bog": 1.7825474745187129,
+   "bracken": 0.543977969271123,
+   "fen/marsh/swamp": 0.5389310690719853,
+   "scrub": 0.5498409624512702,
+   "broadleaf/mixed wood": 1.3550177198631712,
+   "conifer wood": 4.385887024506485,
+   "arable": 0.6847271386102857
+  },
+  "c_w": 0.7135055065155029,
+  "c_s": 0.918968677520752
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "N": 2048,
+ "n_eval_per_fuel": 18432,
+ "bounds": {
+  "dead_moisture_pct": [
+   4.0,
+   14.25
+  ],
+  "live_herb_pct": [
+   30,
+   120
+  ],
+  "wind10_ms": [
+   0,
+   12
+  ],
+  "slope_deg": [
+   0,
+   30
+  ],
+  "ln_adj": [
+   -1.0986122886681098,
+   1.0986122886681098
+  ],
+  "ln_c_w": [
+   -1.0986122886681098,
+   1.0986122886681098
+  ],
+  "ln_c_s": [
+   -1.0986122886681098,
+   1.0986122886681098
+  ]
+ },
+ "dead_moisture_upper": "0.95 x moisture of extinction of each fuel model",
+ "output": "log10 head-fire ROS (km/h), floor 1e-4"
+}

@@ -1,0 +1,25 @@
+# Tested with Python 3.14.7 on Windows 11 (CPU)
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+rasterio==1.5.2
+shapely==2.2.0
+pyogrio==0.13.0
+geopandas==1.2.0
+pyproj==3.8.0
+pyarrow==26.0.1
+xarray==2026.12.0
+netCDF4==1.7.5.1.post1
+torch==2.15.0
+pyamg==5.4.1
+SALib==1.6.0
+matplotlib==3.11.2
+# notebook
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
+jupyterlab
+# data acquisition only (scripts/)
+cdsapi==0.7.7
+requests==2.34.2
+statsmodels==0.15.0

@@ -1,0 +1,104 @@
+{
+ "frozen_utc": "2026-12-10T09:45:53Z",
+ "config": {
+  "SPREAD_FUEL": "le",
+  "SPREAD_WIND": "cfd",
+  "SPREAD_CURING": "schedule",
+  "tc_h": 24.0,
+  "horizon_h": 48.0,
+  "alpha": 0.1,
+  "dist_quantile": 90,
+  "bootstrap_seed": 20261211
+ },
+ "n_training_fires_pooled": 43,
+ "pooled_all": {
+  "form": "rothermel",
+  "adj": {
+   "semi-natural grassland": 0.5383543270157086,
+   "improved grassland": 1.1415101024901102,
+   "heather (dwarf shrub heath)": 1.1547702584547388,
+   "bog": 0.42801300597291536,
+   "bracken": 0.38986560552081106,
+   "fen/marsh/swamp": 0.5261535012510604,
+   "scrub": 0.4639234762625449,
+   "broadleaf/mixed wood": 1.003592543872741,
+   "conifer wood": 2.6816566549209355,
+   "arable": 0.5963037416974505
+  },
+  "c_w": 0.4579620063304901,
+  "c_s": 0.8471025824546814
+ },
+ "conformal": {
+  "calibrated_rothermel": {
+   "n_cal": 39,
+   "k": 36,
+   "radius_m": 930.2418725781247,
+   "abs_log_area_q": 1.1674424659384817
+  },
+  "data_only": {
+   "n_cal": 39,
+   "k": 36,
+   "radius_m": 474.3416490252569,
+   "abs_log_area_q": 3.1350538219618427
+  },
+  "persistence": {
+   "n_cal": 39,
+   "k": 36,
+   "radius_m": 1323.0646242719968,
+   "abs_log_area_q": 1.0198700329236945
+  },
+  "standard_rothermel": {
+   "n_cal": 39,
+   "k": 36,
+   "radius_m": 810.0,
+   "abs_log_area_q": 1.9934919428534572
+  }
+ },
+ "holdout_ids": [
+  14854,
+  47671,
+  48942,
+  52508,
+  54079,
+  55122,
+  55692,
+  55927,
+  56168,
+  56496,
+  58301,
+  58783,
+  58797,
+  59579,
+  60704,
+  60828,
+  61249,
+  62695,
+  62984,
+  63053,
+  63594,
+  63975,
+  64067
+ ],
+ "sha256": {
+  "a1_results.py": "a0af14e20d44f01937f36829749bda1baa469b893bfcf6af080d5a1d34524043",
+  "a2_covariates.py": "5791c016560d84fe7bb4bfd9650bef935ba4b839e66e99110008997ee0a61ab1",
+  "a3_robustness.py": "b7e42a81b44df92d3f1f8065b3f043b44d24e20292b8c83e85b5ada47ada9a00",
+  "a4_generalisation.py": "4c028e9a0764a44807af28d9fd38877df0dd55416d1c378b8935c919445861bd",
+  "a5_holdout.py": "8bbc870bce3a74e45b50c3d36e4566466a2271bdc51030b45ba1aa070ab6d908",
+  "a6_endpoints.py": "115e511bbe4138dbb3521d09bde6a23619d907b2a228c3e3204315c7cd069fe7",
+  "a7_wind_growth.py": "b80bc0f76089d5e53e161644ef651de0a321df393da3d802509b2e323ca7d510",
+  "m3_pinn.py": "290503ec357d9d66609b1f7ca7e98f97e6697564c2e9537a4c9956e523e598b3",
+  "m4_mtt_baseline.py": "f6bcd9fe16e6026f8ce8402ca7a1638044bfd077c6cc7c302df9d08c62d80f4c",
+  "m5_pooled_forecast.py": "de6c05ca29f8a4c6d77797cea32ce72ac8536c92e7bdbd50146d5eb8a1e50d88",
+  "p1_events.py": "c3a2b30197b5129b9047547b325e8fec2b4051332aca6aebb387d66ad5b7a3f6",
+  "p3_domains.py": "d32c070c029c2f00342174ff342337b76c8a746a7d427f92b8525cc7b7e4b648",
+  "p4_living_england.py": "5a68fa3f9c7f259e07eb45ea9500ee9da739bd8960f28dbe6c8521c6649f6af8",
+  "p5_cfd_wind.py": "22ac0716e95b041c08e748da29737a9a317b385cf687aaee91762810f228cba1",
+  "p6_qc_covariates.py": "0ccd1ac04a9c2ae864711a2a74fc22195e5527ac7db324147171190ee76321a3",
+  "rothermel.py": "659ef7d263442e2fa6bbea143298d93350920ec04568c945f717cec8b12cefca",
+  "run_batch.py": "7fce4dccbe2619a11395be3711c17b69b0ad8069bd4e476fbd9b30a8552400c7",
+  "spread_common.py": "40fe931beb65a91ded7fa7ae34a1659a98a2431202c84a064b7cdd4929e38b05",
+  "v1_midas_wind.py": "9615807a4b410e029d38236d24061ae22e526db81ee502183f9e1799617f99a0",
+  "events_spread.csv": "d7af79e7b813dae49e1fff88e5976cf07f26a4c95973e434faef43874075edf0"
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "event_id": 32725,
+ "dominant_fuel": "bog",
+ "base": {
+  "task": "forecast",
+  "fuel_scheme": "le",
+  "wind": "cfd",
+  "curing": "schedule",
+  "n_test_det": 25,
+  "n_test_overpasses": 10,
+  "burned_sorensen": 0.585985594474462,
+  "hit_rate": 0.52,
+  "early_rate": 0.375,
+  "false_alarm_ha": 0.0,
+  "final_sorensen": 0.17507089138207374,
+  "burned_area_end_ha": 199.89
+ },
+ "oat": [
+  {
+   "factor": "ln_adj_dominant",
+   "value": -0.6931471805599453,
+   "burned_sorensen": 0.5838026300954625,
+   "burned_area_end_ha": 181.26
+  },
+  {
+   "factor": "ln_adj_dominant",
+   "value": -0.23104906018664845,
+   "burned_sorensen": 0.5859084084214137,
+   "burned_area_end_ha": 199.07999999999998
+  },
+  {
+   "factor": "ln_adj_dominant",
+   "value": 0.2310490601866484,
+   "burned_sorensen": 0.5832534544442636,
+   "burned_area_end_ha": 221.48999999999998
+  },
+  {
+   "factor": "ln_adj_dominant",
+   "value": 0.6931471805599453,
+   "burned_sorensen": 0.5944507782216115,
+   "burned_area_end_ha": 271.17
+  },
+  {
+   "factor": "ln_c_w",
+   "value": -0.6931471805599453,
+   "burned_sorensen": 0.5924980796853783,
+   "burned_area_end_ha": 189.09
+  },
+  {
+   "factor": "ln_c_w",
+   "value": -0.23104906018664845,
+   "burned_sorensen": 0.5891322770329601,
+   "burned_area_end_ha": 194.31
+  },
+  {
+   "factor": "ln_c_w",
+   "value": 0.2310490601866484,
+   "burned_sorensen": 0.5823589270688676,
+   "burned_area_end_ha": 216.35999999999999
+  },
+  {
+   "factor": "ln_c_w",
+   "value": 0.6931471805599453,
+   "burned_sorensen": 0.5731558850375853,
+   "burned_area_end_ha": 233.73
+  },
+  {
+   "factor": "ln_c_s",
+   "value": -0.6931471805599453,
+   "burned_sorensen": 0.5862567659693706,
+   "burned_area_end_ha": 199.62
+  },
+  {
+   "factor": "ln_c_s",
+   "value": -0.23104906018664845,
+   "burned_sorensen": 0.5861097959569133,
+   "burned_area_end_ha": 200.07
+  },
+  {
+   "factor": "ln_c_s",
+   "value": 0.2310490601866484,
+   "burned_sorensen": 0.5859480135701434,
+   "burned_area_end_ha": 200.34
+  },
+  {
+   "factor": "ln_c_s",
+   "value": 0.6931471805599453,
+   "burned_sorensen": 0.5858445822048657,
+   "burned_area_end_ha": 200.51999999999998
+  },
+  {
+   "factor": "wind_speed_scale",
+   "value": 0.8,
+   "burned_sorensen": 0.5899379044745601,
+   "burned_area_end_ha": 192.32999999999998
+  },
+  {
+   "factor": "wind_speed_scale",
+   "value": 0.9333333333333333,
+   "burned_sorensen": 0.5871875479047505,
+   "burned_area_end_ha": 196.82999999999998
+  },
+  {
+   "factor": "wind_speed_scale",
+   "value": 1.0666666666666667,
+   "burned_sorensen": 0.5836249683419745,
+   "burned_area_end_ha": 212.67
+  },
+  {
+   "factor": "wind_speed_scale",
+   "value": 1.2,
+   "burned_sorensen": 0.5817881024658289,
+   "burned_area_end_ha": 214.38
+  },
+  {
+   "factor": "wind_dir_offset_deg",
+   "value": -20.0,
+   "burned_sorensen": 0.5890620525748466,
+   "burned_area_end_ha": 193.41
+  },
+  {
+   "factor": "wind_dir_offset_deg",
+   "value": -6.666666666666666,
+   "burned_sorensen": 0.5861419904217201,
+   "burned_area_end_ha": 196.82999999999998
+  },
+  {
+   "factor": "wind_dir_offset_deg",
+   "value": 6.666666666666668,
+   "burned_sorensen": 0.5858928967333752,
+   "burned_area_end_ha": 206.82
+  },
+  {
+   "factor": "wind_dir_offset_deg",
+   "value": 20.0,
+   "burned_sorensen": 0.5872465163008553,
+   "burned_area_end_ha": 207.63
+  },
+  {
+   "factor": "moisture_offset_pp",
+   "value": -2.0,
+   "burned_sorensen": 0.5825189503776885,
+   "burned_area_end_ha": 241.47
+  },
+  {
+   "factor": "moisture_offset_pp",
+   "value": -0.6666666666666667,
+   "burned_sorensen": 0.5847379369567514,
+   "burned_area_end_ha": 215.73
+  },
+  {
+   "factor": "moisture_offset_pp",
+   "value": 0.6666666666666665,
+   "burned_sorensen": 0.587221236453385,
+   "burned_area_end_ha": 193.41
+  },
+  {
+   "factor": "moisture_offset_pp",
+   "value": 2.0,
+   "burned_sorensen": 0.589148174535499,
+   "burned_area_end_ha": 187.38
+  }
+ ],
+ "morris": {
+  "burned_sorensen": {
+   "mu_star": [
+    0.008383149544001794,
+    0.014939966819957889,
+    0.00020141258069264478,
+    0.008705126946184888,
+    0.005369008662603503,
+    0.008461719188798405
+   ],
+   "mu_star_conf": [
+    0.004160726359314401,
+    0.0038935435837938116,
+    0.00011251979653894964,
+    0.003992625023126453,
+    0.002004128480152476,
+    0.004170042319940334
+   ],
+   "sigma": [
+    0.01093579689071582,
+    0.006440125657690996,
+    0.00025311670232759,
+    0.006586230086810553,
+    0.005919020380690118,
+    0.008136612177852817
+   ]
+  },
+  "ln_burned_area": {
+   "mu_star": [
+    0.38618366853708647,
+    0.19547049822044715,
+    0.003440018910522902,
+    0.1194522830578089,
+    0.05033630220719143,
+    0.2766983336669666
+   ],
+   "mu_star_conf": [
+    0.08196723836686182,
+    0.05322111707772985,
+    0.0019336117485978413,
+    0.054293034956356144,
+    0.03040173394988608,
+    0.08737738263004866
+   ],
+   "sigma": [
+    0.14532372144921082,
+    0.08316795736125784,
+    0.004974229058677167,
+    0.08780028790546818,
+    0.05573331305220723,
+    0.1436102159342111
+   ]
+  },
+  "names": [
+   "ln_adj_dominant",
+   "ln_c_w",
+   "ln_c_s",
+   "wind_speed_scale",
+   "wind_dir_offset_deg",
+   "moisture_offset_pp"
+  ]
+ },
+ "n_morris_runs": 70
+}

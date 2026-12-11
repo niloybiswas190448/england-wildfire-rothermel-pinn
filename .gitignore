@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+02_weather_climate/W1_ERA5_Land/hourly_event_windows/_unzipped/
+notebooks/_scratch/
+.venv/
