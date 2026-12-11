@@ -1,6 +1,6 @@
 # Calibrating Rothermel spread for English wildfires from VIIRS active fires
 
-Code, model inputs, model outputs and a reproducibility notebook for the study *Standard fuel models over-predict the satellite-observed growth of English wildfires* by **Niloy Biswas** and **Bayes Ahmed** (Department of Risk and Disaster Reduction, University College London). The manuscript is in preparation for *Environmental Modelling & Software*; citation details will be added on publication, and `CITATION.cff` gives the current citation for this repository.
+Code, model inputs, model outputs and a reproducibility notebook for the study *Standard fuel models over-predict the satellite-observed growth of English wildfires* by **Niloy Biswas** (Khulna University, Bangladesh) and **Bayes Ahmed** (Department of Risk and Disaster Reduction, University College London). The manuscript is in preparation for *Environmental Modelling & Software*; citation details will be added on publication, and `CITATION.cff` gives the current citation for this repository.
 
 A physics-informed neural network (PINN) built around Rothermel's surface spread model learns fuel-class, wind and slope multipliers from VIIRS 375 m active-fire detections of English fires. Multipliers pooled over training fires are then used in a minimum-travel-time forecast of 24–72 h growth and tested on fires the model has never seen, including a frozen temporal hold-out (2025–2026).
 
