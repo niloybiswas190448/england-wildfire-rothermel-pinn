@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "england-wildfire-rothermel-pinn: Rothermel-PINN calibration and growth forecasts of English wildfires from VIIRS active fires"
+type: software
+authors:
+  - family-names: Biswas
+    given-names: Niloy
+    affiliation: "Department of Risk and Disaster Reduction, University College London"
+  - family-names: Ahmed
+    given-names: Bayes
+    affiliation: "Department of Risk and Disaster Reduction, University College London"
+    orcid: "https://orcid.org/0000-0001-5092-5528"
+repository-code: "https://github.com/niloybiswas190448/england-wildfire-rothermel-pinn"
+license: MIT
+version: "1.0.0-pre"
+date-released: "2026-12-11"
+keywords:
+  - wildfire spread
+  - Rothermel model
+  - physics-informed neural network
+  - VIIRS active fire
+  - England
